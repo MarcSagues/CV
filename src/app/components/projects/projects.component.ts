@@ -56,12 +56,12 @@ import { Component } from '@angular/core';
                 }
                 @if (project.downloadUrl) {
                   <a
-                    class="inline-flex h-9 w-full items-center justify-center gap-1.5 px-2 rounded-md border border-accent-400 bg-accent-50 dark:bg-accent-900/20 text-slate-900 dark:text-white hover:bg-accent-100 dark:hover:bg-accent-900/35 transition-all duration-200 text-sm font-semibold whitespace-nowrap"
+                    class="inline-flex h-9 w-full items-center justify-center gap-2 px-2 rounded-md border border-primary-200 dark:border-primary-800 text-primary-700 dark:text-primary-300 bg-primary-50/70 dark:bg-primary-900/20 hover:bg-primary-100 dark:hover:bg-primary-900/35 transition-colors text-xs font-semibold whitespace-nowrap"
                     [href]="project.downloadUrl"
                     [attr.aria-label]="'Download ' + project.name + ' for Windows'"
                   >
-                    Download
                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 4.5 10.5 3v8H2V4.5Zm10-1.7L22 1v10H12V2.8ZM2 12.5h8.5v8L2 19v-6.5Zm10 0h10v10l-10-1.8v-8.2Z"/></svg>
+                    Download
                   </a>
                 }
               </div>
@@ -80,7 +80,7 @@ export class ProjectsComponent {
     {
       name: 'Piqo — Weekly Football Pool App',
       description: 'Production mobile app (iOS & Android, via Capacitor) for weekly football prediction pools among groups of friends: matchdays, groups, leaderboards, streaks, badges and push notifications.',
-      url: 'https://piqo.es',
+      url: 'https://app.piqo.es',
       appStoreUrl: 'https://apps.apple.com/us/app/piqo/id6811123768',
       image: 'projects/piqo-icon.png',
       technologies: ['Angular', 'Capacitor', 'NestJS', 'Prisma', 'PostgreSQL', 'iOS / Android', 'PWA'],
