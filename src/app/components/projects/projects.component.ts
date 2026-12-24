@@ -78,6 +78,13 @@ import { Component } from '@angular/core';
 export class ProjectsComponent {
   projects = [
     {
+      name: 'SkinTandem — P2P CS2 Skin Trading',
+      description: 'Peer-to-peer platform for swapping CS2 skins directly between players: publish skins, negotiate offers in-app and complete the trade on Steam. No deposits, no fees and no custody.',
+      url: 'https://skintandem.com',
+      image: 'projects/skintandem-icon.svg',
+      technologies: ['Next.js', 'React', 'TypeScript', 'NestJS', 'PostgreSQL', 'Steam OpenID', 'Chrome Extension']
+    },
+    {
       name: 'Piqo — Weekly Football Pool App',
       description: 'Production mobile app (iOS & Android, via Capacitor) for weekly football prediction pools among groups of friends: matchdays, groups, leaderboards, streaks, badges and push notifications.',
       url: 'https://app.piqo.es',
